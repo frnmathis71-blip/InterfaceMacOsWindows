@@ -5,6 +5,7 @@ using Verger.Core.Localization;
 using Verger.Core.Modules;
 using Verger.Core.Screens;
 using Verger.Core.Settings;
+using Verger.Core.Windows;
 
 namespace Verger.App.Dock;
 
@@ -26,6 +27,7 @@ internal sealed class DockModule(VergerController controller) : IVergerModule
         Rebuild();
         controller.Screens!.Changed += OnScreensChanged;
         controller.Windows.WindowsChanged += OnWindowsChanged;
+        controller.Windows.ForegroundChanged += OnForegroundChanged;
         controller.SettingsChanged += OnSettingsChanged;
         controller.Theme.ThemeChanged += OnSettingsChanged;
         _badges.Changed += OnWindowsChanged;
@@ -38,6 +40,7 @@ internal sealed class DockModule(VergerController controller) : IVergerModule
         _refresh.Tick -= OnRefreshTick;
         controller.Screens!.Changed -= OnScreensChanged;
         controller.Windows.WindowsChanged -= OnWindowsChanged;
+        controller.Windows.ForegroundChanged -= OnForegroundChanged;
         controller.SettingsChanged -= OnSettingsChanged;
         controller.Theme.ThemeChanged -= OnSettingsChanged;
         _badges.Changed -= OnWindowsChanged;
@@ -105,6 +108,13 @@ internal sealed class DockModule(VergerController controller) : IVergerModule
     }
 
     private void OnScreensChanged(object? sender, ScreenChanges changes) => Rebuild();
+
+    /// <summary>NF-09 : rien au-dessus d'une appli en plein écran.</summary>
+    private void OnForegroundChanged(object? sender, WindowInfo? foreground)
+    {
+        var hidden = Fullscreen.ScreensToHide(foreground, controller.Screens!.Screens);
+        foreach (var (id, dock) in _docks) dock.SetFullscreen(hidden.Contains(id));
+    }
 
     private void OnSettingsChanged(object? sender, EventArgs e)
     {
