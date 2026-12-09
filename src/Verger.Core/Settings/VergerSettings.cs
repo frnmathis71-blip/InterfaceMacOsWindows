@@ -118,4 +118,19 @@ public sealed class WidgetsSettings
 {
     /// <summary>RG-02.</summary>
     public bool Enabled { get; set; } = true;
+
+    /// <summary>WG-07 : widgets posés sur le bureau ; null = disposition de la maquette au premier lancement.</summary>
+    public List<Widgets.WidgetInstance>? Instances { get; set; }
+
+    /// <summary>WG-03 : ville de la météo et ses coordonnées (trouvées par le géocodage d'Open-Meteo).</summary>
+    public string WeatherCity { get; set; } = "Paris";
+    public double? WeatherLatitude { get; set; } = 48.8534;
+    public double? WeatherLongitude { get; set; } = 2.3488;
+
+    /// <summary>WG-04 : une image ou un dossier pour le diaporama.</summary>
+    public string PhotoPath { get; set; } = "";
+    public int PhotoIntervalSeconds { get; set; } = 30;
+
+    /// <summary>WG-11 : texte des notes, enregistré automatiquement.</summary>
+    public string NotesText { get; set; } = "";
 }
