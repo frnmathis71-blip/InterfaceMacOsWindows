@@ -1,0 +1,75 @@
+<Window x:Class="Verger.App.StartMenu.StartMenuWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:loc="clr-namespace:Verger.App.Localization"
+        Title="{loc:Tr StartMenu.Title}" WindowStyle="None" ResizeMode="NoResize" ShowInTaskbar="False" Topmost="True"
+        Background="{DynamicResource LaunchpadOverlayBrush}" FontFamily="{StaticResource FontFamily}"
+        PreviewKeyDown="OnPreviewKeyDown" MouseWheel="OnMouseWheel">
+    <WindowChrome.WindowChrome>
+        <WindowChrome CaptionHeight="0" GlassFrameThickness="-1" ResizeBorderThickness="0" UseAeroCaptionButtons="False" />
+    </WindowChrome.WindowChrome>
+    <!-- MD-03 : grille plein écran façon Launchpad, fond flouté -->
+    <Grid x:Name="Root" Background="Transparent" MouseLeftButtonUp="OnBackgroundClick" RenderTransformOrigin="0.5,0.5">
+        <Grid.RenderTransform>
+            <ScaleTransform x:Name="Zoom" />
+        </Grid.RenderTransform>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <!-- MD-04 : recherche active dès l'ouverture -->
+        <Border Width="{StaticResource LaunchpadSearchWidth}" Height="{StaticResource LaunchpadSearchHeight}" Margin="0,48,0,32"
+                Background="{DynamicResource TileBackgroundBrush}" BorderBrush="{DynamicResource BorderBrush}"
+                BorderThickness="{StaticResource BorderThickness}" CornerRadius="{StaticResource RadiusMenu}">
+            <DockPanel Margin="12,0">
+                <TextBlock x:Name="SearchGlyph" DockPanel.Dock="Left" Style="{StaticResource Icon}" Foreground="{DynamicResource TextSecondaryBrush}" Margin="0,0,10,0" />
+                <Grid>
+                    <TextBlock x:Name="Placeholder" Style="{StaticResource TextSecondary}" FontSize="{StaticResource FontSearch}" Text="{loc:Tr StartMenu.Search}" IsHitTestVisible="False" />
+                    <TextBox x:Name="Search" Background="Transparent" BorderThickness="0" FontSize="{StaticResource FontSearch}" FontFamily="{StaticResource FontFamily}"
+                             Foreground="{DynamicResource TextPrimaryBrush}" CaretBrush="{DynamicResource TextPrimaryBrush}" VerticalContentAlignment="Center"
+                             TextChanged="OnSearchChanged" />
+                </Grid>
+            </DockPanel>
+        </Border>
+
+        <StackPanel Grid.Row="1" x:Name="Body" HorizontalAlignment="Center" Background="Transparent">
+            <StackPanel x:Name="PinnedSection">
+                <TextBlock Style="{StaticResource TextTitle}" FontSize="{StaticResource FontBody}" Foreground="{DynamicResource TextSecondaryBrush}" Margin="0,0,0,12" Text="{loc:Tr StartMenu.Pinned}" />
+                <UniformGrid x:Name="PinnedGrid" Columns="{StaticResource LaunchpadColumnsInt}" />
+                <Border Height="1" Background="{DynamicResource SeparatorBrush}" Margin="0,24" />
+                <TextBlock Style="{StaticResource TextTitle}" FontSize="{StaticResource FontBody}" Foreground="{DynamicResource TextSecondaryBrush}" Margin="0,0,0,12" Text="{loc:Tr StartMenu.AllApps}" />
+            </StackPanel>
+            <UniformGrid x:Name="AppsGrid" Columns="{StaticResource LaunchpadColumnsInt}" VerticalAlignment="Top" />
+            <TextBlock x:Name="NoResult" Style="{StaticResource TextSecondary}" FontSize="{StaticResource FontSearch}" HorizontalAlignment="Center" Visibility="Collapsed" />
+        </StackPanel>
+
+        <ItemsControl Grid.Row="2" x:Name="Dots" HorizontalAlignment="Center" Margin="0,16">
+            <ItemsControl.ItemsPanel>
+                <ItemsPanelTemplate><StackPanel Orientation="Horizontal" /></ItemsPanelTemplate>
+            </ItemsControl.ItemsPanel>
+        </ItemsControl>
+
+        <!-- MD-07 : accès rapide -->
+        <Border Grid.Row="3" HorizontalAlignment="Center" Margin="0,0,0,48" Padding="8"
+                Background="{DynamicResource MenuBackgroundBrush}" BorderBrush="{DynamicResource BorderBrush}"
+                BorderThickness="{StaticResource BorderThickness}" CornerRadius="{StaticResource RadiusWidget}">
+            <StackPanel x:Name="QuickAccess" Orientation="Horizontal" />
+        </Border>
+
+        <!-- MD-06 : dossier ouvert -->
+        <Grid x:Name="FolderOverlay" Grid.RowSpan="4" Visibility="Collapsed" Background="{DynamicResource LaunchpadOverlayBrush}" MouseLeftButtonUp="OnFolderOverlayClick">
+            <Border HorizontalAlignment="Center" VerticalAlignment="Center" Padding="24" Background="{DynamicResource MenuBackgroundBrush}"
+                    BorderBrush="{DynamicResource BorderBrush}" BorderThickness="{StaticResource BorderThickness}" CornerRadius="{StaticResource RadiusWidget}"
+                    MouseLeftButtonUp="OnFolderPanelClick">
+                <StackPanel>
+                    <TextBox x:Name="FolderName" Style="{StaticResource TextField}" HorizontalAlignment="Center" HorizontalContentAlignment="Center"
+                             FontSize="{StaticResource FontSettingsSection}" ToolTip="{loc:Tr StartMenu.FolderName}" LostFocus="OnFolderRenamed" Margin="0,0,0,16" />
+                    <UniformGrid x:Name="FolderGrid" Columns="4" />
+                </StackPanel>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>
