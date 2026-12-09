@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="App.Name" xml:space="preserve">
+    <value>Verger</value>
+  </data>
+  <data name="Tray.Tooltip" xml:space="preserve">
+    <value>Verger</value>
+  </data>
+  <data name="Tray.Settings" xml:space="preserve">
+    <value>Réglages…</value>
+  </data>
+  <data name="Tray.ShowTaskbar" xml:space="preserve">
+    <value>Afficher la barre Windows</value>
+  </data>
+  <data name="Tray.HideTaskbar" xml:space="preserve">
+    <value>Masquer la barre Windows</value>
+  </data>
+  <data name="Tray.Pause" xml:space="preserve">
+    <value>Pause</value>
+  </data>
+  <data name="Tray.Resume" xml:space="preserve">
+    <value>Reprendre</value>
+  </data>
+  <data name="Tray.Quit" xml:space="preserve">
+    <value>Quitter Verger</value>
+  </data>
+  <data name="Tab.General" xml:space="preserve">
+    <value>Général</value>
+  </data>
+  <data name="Tab.Appearance" xml:space="preserve">
+    <value>Apparence</value>
+  </data>
+  <data name="Tab.MenuBar" xml:space="preserve">
+    <value>Barre de menu</value>
+  </data>
+  <data name="Tab.Dock" xml:space="preserve">
+    <value>Dock</value>
+  </data>
+  <data name="Tab.StartMenu" xml:space="preserve">
+    <value>Menu Démarrer</value>
+  </data>
+  <data name="Tab.Widgets" xml:space="preserve">
+    <value>Widgets</value>
+  </data>
+  <data name="Tab.Shortcuts" xml:space="preserve">
+    <value>Raccourcis clavier</value>
+  </data>
+  <data name="Tab.About" xml:space="preserve">
+    <value>À propos de Verger</value>
+  </data>
+  <data name="Settings.Title" xml:space="preserve">
+    <value>Réglages de Verger</value>
+  </data>
+  <data name="General.LaunchAtStartup" xml:space="preserve">
+    <value>Ouvrir Verger au démarrage de Windows</value>
+  </data>
+  <data name="General.Settings" xml:space="preserve">
+    <value>Fichier de réglages</value>
+  </data>
+  <data name="General.SettingsHint" xml:space="preserve">
+    <value>Les réglages sont enregistrés dans un fichier JSON lisible.</value>
+  </data>
+  <data name="General.Export" xml:space="preserve">
+    <value>Exporter…</value>
+  </data>
+  <data name="General.Import" xml:space="preserve">
+    <value>Importer…</value>
+  </data>
+  <data name="General.ImportError" xml:space="preserve">
+    <value>Ce fichier n'est pas un fichier de réglages Verger.</value>
+  </data>
+  <data name="General.JsonFilter" xml:space="preserve">
+    <value>Réglages Verger (*.json)|*.json</value>
+  </data>
+  <data name="Appearance.Theme" xml:space="preserve">
+    <value>Thème</value>
+  </data>
+  <data name="Appearance.Light" xml:space="preserve">
+    <value>Clair</value>
+  </data>
+  <data name="Appearance.Dark" xml:space="preserve">
+    <value>Sombre</value>
+  </data>
+  <data name="Appearance.Auto" xml:space="preserve">
+    <value>Automatique</value>
+  </data>
+  <data name="Appearance.AutoHint" xml:space="preserve">
+    <value>En automatique, Verger suit le thème de Windows.</value>
+  </data>
+  <data name="MenuBar.Enabled" xml:space="preserve">
+    <value>Afficher la barre de menu</value>
+  </data>
+  <data name="Dock.Enabled" xml:space="preserve">
+    <value>Afficher le Dock</value>
+  </data>
+  <data name="Dock.TaskbarSection" xml:space="preserve">
+    <value>Barre des tâches Windows</value>
+  </data>
+  <data name="Dock.TaskbarHidden" xml:space="preserve">
+    <value>Masquée tant que Verger est ouvert</value>
+  </data>
+  <data name="Dock.TaskbarHiddenHint" xml:space="preserve">
+    <value>Elle revient toute seule quand vous quittez Verger.</value>
+  </data>
+  <data name="Dock.TaskbarVisible" xml:space="preserve">
+    <value>Affichée</value>
+  </data>
+  <data name="Dock.TaskbarVisibleHint" xml:space="preserve">
+    <value>Verger la laisse visible jusqu'à ce que vous la masquiez.</value>
+  </data>
+  <data name="Dock.ShowTaskbar" xml:space="preserve">
+    <value>Afficher la barre Windows</value>
+  </data>
+  <data name="Dock.HideTaskbar" xml:space="preserve">
+    <value>Masquer la barre Windows</value>
+  </data>
+  <data name="StartMenu.InterceptWindowsKey" xml:space="preserve">
+    <value>Ouvrir le menu Démarrer de Verger avec la touche Windows</value>
+  </data>
+  <data name="StartMenu.InterceptWindowsKeyHint" xml:space="preserve">
+    <value>Désactivé, la touche Windows retrouve son comportement d'origine.</value>
+  </data>
+  <data name="Widgets.Enabled" xml:space="preserve">
+    <value>Afficher les widgets</value>
+  </data>
+  <data name="Shortcuts.Emergency" xml:space="preserve">
+    <value>Quitter Verger et restaurer le bureau Windows</value>
+  </data>
+  <data name="Shortcuts.EmergencyHint" xml:space="preserve">
+    <value>Raccourci d'urgence, actif même si Verger ne répond plus à la souris.</value>
+  </data>
+  <data name="About.Version" xml:space="preserve">
+    <value>Version {0}</value>
+  </data>
+  <data name="About.Description" xml:space="preserve">
+    <value>Verger donne au bureau de Windows une barre de menu, un Dock, un menu Démarrer et des widgets, sans rien modifier dans Windows.</value>
+  </data>
+  <data name="About.Log" xml:space="preserve">
+    <value>Ouvrir le journal</value>
+  </data>
+  <data name="Error.AlreadyRunning" xml:space="preserve">
+    <value>Verger est déjà ouvert.</value>
+  </data>
+</root>

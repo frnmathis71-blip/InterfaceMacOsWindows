@@ -29,6 +29,7 @@ Couleurs : `#RRGGBB`, ou `#AARRGGBB` quand une opacité est indiquée.
 |---|---|---|
 | `Accent` | `#3B82F6` | Couleur d'accent par défaut, remplacée par l'accent Windows quand il est disponible ; sélection de menu, onglet actif, curseurs, icônes actives du Centre de contrôle, jauge processeur |
 | `AccentStrong` | `#2563EB` | Bouton principal (« Afficher la barre Windows ») |
+| `TextOnAccent` | `#FFFFFF` | Texte et pictogrammes posés sur `Accent`, `AccentStrong` ou une tuile de couleur |
 | `Danger` | `#E5483D` | Jour courant du calendrier, titre du mois, suppression |
 | `Warning` | `#E7A217` | Titre du widget Notes |
 | `Success` | `#22C55E` | Interrupteur activé, jauge batterie |
@@ -157,6 +158,11 @@ Variable Display, Inter, Segoe UI`.
 | `SettingsSidebarWidth` | 220 | |
 | `SettingsRowHeight` | 48 | Ligne de réglage |
 | `ControlCenterWidth` | 320 | Centre de contrôle |
+| `ControlHeight` | 32 | Contrôle segmenté, champ de saisie, bouton secondaire |
+| `ButtonHeight` | 40 | Bouton principal |
+| `ToggleWidth` | 40 | Interrupteur |
+| `ToggleHeight` | 24 | Interrupteur (pastille de 20) |
+| `TabBadgeSize` | 24 | Pastille d'onglet des réglages (rayon 6) |
 
 ## 5. Formes
 

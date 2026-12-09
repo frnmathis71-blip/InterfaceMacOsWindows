@@ -10,8 +10,16 @@
     <RuntimeIdentifier>win-x64</RuntimeIdentifier>
     <SelfContained>false</SelfContained>
     <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\verger.ico</ApplicationIcon>
   </PropertyGroup>
   <ItemGroup>
+    <Using Include="System.IO" />
+    <Resource Include="Assets\verger.ico" />
+  </ItemGroup>
+  <ItemGroup>
     <ProjectReference Include="..\Verger.Core\Verger.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="H.NotifyIcon.Wpf" Version="2.4.1" />
   </ItemGroup>
 </Project>

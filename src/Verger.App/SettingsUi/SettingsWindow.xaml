@@ -1,0 +1,46 @@
+<Window x:Class="Verger.App.SettingsUi.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:loc="clr-namespace:Verger.App.Localization"
+        Title="{loc:Tr Settings.Title}"
+        Width="{StaticResource SettingsWidth}" Height="{StaticResource SettingsHeight}"
+        WindowStartupLocation="CenterScreen" ResizeMode="CanMinimize" WindowStyle="None"
+        Background="{DynamicResource WindowContentBrush}"
+        FontFamily="{StaticResource FontFamily}">
+    <WindowChrome.WindowChrome>
+        <WindowChrome CaptionHeight="48" GlassFrameThickness="0" CornerRadius="0" ResizeBorderThickness="0" UseAeroCaptionButtons="False" />
+    </WindowChrome.WindowChrome>
+    <Grid Binding.SourceUpdated="OnSettingChanged">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- Barre latérale : un onglet par élément (RG-01) -->
+        <Border Width="{StaticResource SettingsSidebarWidth}" Background="{DynamicResource WindowSidebarBrush}" BorderBrush="{DynamicResource SeparatorBrush}" BorderThickness="0,0,1,0">
+            <DockPanel Margin="12,20,12,12">
+                <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="8,0,0,24" WindowChrome.IsHitTestVisibleInChrome="True">
+                    <Button Style="{StaticResource WindowLight}" Background="{DynamicResource WindowCloseBrush}" Click="OnClose" />
+                    <Button Style="{StaticResource WindowLight}" Background="{DynamicResource WindowMinimizeBrush}" Click="OnMinimize" />
+                    <Button Style="{StaticResource WindowLight}" Background="{DynamicResource WindowZoomBrush}" IsEnabled="False" />
+                </StackPanel>
+                <ListBox x:Name="Tabs" Background="Transparent" BorderThickness="0" ItemContainerStyle="{StaticResource SidebarItem}"
+                         SelectionChanged="OnTabChanged" ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal">
+                                <Border Width="{StaticResource TabBadgeSize}" Height="{StaticResource TabBadgeSize}" CornerRadius="6"
+                                        Background="{Binding Color}" Margin="0,0,12,0" />
+                                <TextBlock Text="{Binding Title}" VerticalAlignment="Center" />
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </DockPanel>
+        </Border>
+
+        <ScrollViewer Grid.Column="1" VerticalScrollBarVisibility="Auto">
+            <ContentControl x:Name="Page" Margin="32,40,32,32" />
+        </ScrollViewer>
+    </Grid>
+</Window>

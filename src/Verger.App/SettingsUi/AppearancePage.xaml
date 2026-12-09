@@ -1,0 +1,18 @@
+<UserControl x:Class="Verger.App.SettingsUi.AppearancePage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:loc="clr-namespace:Verger.App.Localization">
+    <StackPanel>
+        <TextBlock Style="{StaticResource SettingsPageTitle}" Text="{loc:Tr Tab.Appearance}" />
+        <Border Style="{StaticResource SettingsCard}"><StackPanel>
+                <Border Style="{StaticResource SettingsRowLast}"><DockPanel>
+                    <Border DockPanel.Dock="Right" Style="{StaticResource SegmentedGroup}"><StackPanel Orientation="Horizontal">
+                        <RadioButton Style="{StaticResource Segment}" GroupName="Theme" Content="{loc:Tr Appearance.Light}" IsChecked="{Binding Appearance.Theme, Converter={StaticResource EnumIs}, ConverterParameter=Light, NotifyOnSourceUpdated=True}" />
+                        <RadioButton Style="{StaticResource Segment}" GroupName="Theme" Content="{loc:Tr Appearance.Dark}" IsChecked="{Binding Appearance.Theme, Converter={StaticResource EnumIs}, ConverterParameter=Dark, NotifyOnSourceUpdated=True}" />
+                        <RadioButton Style="{StaticResource Segment}" GroupName="Theme" Content="{loc:Tr Appearance.Auto}" IsChecked="{Binding Appearance.Theme, Converter={StaticResource EnumIs}, ConverterParameter=Auto, NotifyOnSourceUpdated=True}" />
+                    </StackPanel></Border>
+                    <StackPanel VerticalAlignment="Center"><TextBlock Style="{StaticResource SettingsLabel}" Text="{loc:Tr Appearance.Theme}" /><TextBlock Style="{StaticResource SettingsHint}" Text="{loc:Tr Appearance.AutoHint}" /></StackPanel>
+                </DockPanel></Border>
+        </StackPanel></Border>
+    </StackPanel>
+</UserControl>

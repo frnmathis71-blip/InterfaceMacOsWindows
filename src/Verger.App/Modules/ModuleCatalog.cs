@@ -1,0 +1,10 @@
+namespace Verger.App.Modules;
+
+/// <summary>Liste des éléments visibles de Verger ; chaque étape y ajoute le sien.</summary>
+internal static class ModuleCatalog
+{
+    public static void Register(VergerController controller)
+    {
+        _ = controller;
+    }
+}
