@@ -20,13 +20,45 @@ public sealed class ModuleHost(IEnumerable<IVergerModule> modules, ILog log)
 {
     private readonly List<IVergerModule> _modules = [.. modules];
     private readonly HashSet<IVergerModule> _running = [];
+    private bool _applying;
+    private bool _applyAgain;
 
     public bool IsPaused { get; private set; }
 
     public IReadOnlyCollection<string> Running => [.. _running.Select(m => m.Name)];
 
-    /// <summary>Applique les réglages : démarre les modules activés, arrête les autres.</summary>
+    /// <summary>Vrai si un module correspondant a bien démarré.</summary>
+    public bool IsRunning(Func<IVergerModule, bool> match) => _running.Any(match);
+
+    /// <summary>
+    /// Applique les réglages : démarre les modules activés, arrête les autres. Un module qui enregistre les
+    /// réglages pendant son démarrage relance Apply : l'appel est alors rejoué après la passe en cours,
+    /// jamais imbriqué (sinon le module démarrerait deux fois).
+    /// </summary>
     public void Apply(VergerSettings settings)
+    {
+        if (_applying)
+        {
+            _applyAgain = true;
+            return;
+        }
+        _applying = true;
+        try
+        {
+            do
+            {
+                _applyAgain = false;
+                ApplyOnce(settings);
+            }
+            while (_applyAgain);
+        }
+        finally
+        {
+            _applying = false;
+        }
+    }
+
+    private void ApplyOnce(VergerSettings settings)
     {
         foreach (var module in _modules)
         {
