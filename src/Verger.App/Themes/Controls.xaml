@@ -444,6 +444,7 @@
         </Setter>
     </Style>
     <!-- Widgets (charte § 6) : fond SurfaceBackground, rayon 16, bordure 1 px, marge intérieure 20 -->
+    <Thickness x:Key="WidgetPaddingThickness">20</Thickness>
     <Style x:Key="WidgetCard" TargetType="Border">
         <Setter Property="Background" Value="{DynamicResource SurfaceBackgroundBrush}" />
         <Setter Property="BorderBrush" Value="{DynamicResource BorderBrush}" />
@@ -451,7 +452,6 @@
         <Setter Property="CornerRadius" Value="{StaticResource RadiusWidget}" />
         <Setter Property="Padding" Value="{StaticResource WidgetPaddingThickness}" />
     </Style>
-    <Thickness x:Key="WidgetPaddingThickness">20</Thickness>
     <Style x:Key="WidgetTitle" TargetType="TextBlock" BasedOn="{StaticResource TextTitle}">
         <Setter Property="FontSize" Value="{StaticResource FontTitle}" />
         <Setter Property="Margin" Value="0,0,0,8" />

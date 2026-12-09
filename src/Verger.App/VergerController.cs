@@ -7,6 +7,7 @@ using Verger.Core.Input;
 using Verger.Core.Logging;
 using Verger.Core.Modules;
 using Verger.Core.Safety;
+using Verger.Core.Dock;
 using Verger.Core.Settings;
 using Verger.Core.Startup;
 using Verger.Core.Tray;
@@ -82,8 +83,8 @@ internal sealed class VergerController : IDisposable
         if (!KeyGesture.TryParse(Settings.General.EmergencyHotkey, out var emergency) || !_hotkeys.Register(emergency, Quit))
             Log.Error($"Raccourci d'urgence « {Settings.General.EmergencyHotkey} » indisponible.");
 
-        ApplyTaskbarPolicy();
         Modules.Apply(Settings);
+        ApplyTaskbarPolicy(); // après le démarrage des modules : seulement si le Dock est bien là
         _tray = new TrayIconService(this);
         Log.Info("Verger démarré.");
         _resources = new ResourceWatch(Log);
@@ -98,6 +99,7 @@ internal sealed class VergerController : IDisposable
         _theme?.SetPreference(Settings.Appearance.Theme);
         _startup.Apply(Settings.General.LaunchAtStartup, AppPaths.Executable);
         Modules.Apply(Settings);
+        KeepTaskbarWithoutDock();
         SettingsChanged?.Invoke(this, EventArgs.Empty);
     }
 
@@ -170,7 +172,18 @@ internal sealed class VergerController : IDisposable
     /// <summary>DK-09 : barre des tâches masquée par défaut tant que le Dock est affiché.</summary>
     private void ApplyTaskbarPolicy()
     {
-        if (Settings.Dock.Enabled && Settings.Dock.HideWindowsTaskbar) Guard.HideTaskbar();
+        if (TaskbarPolicy.ShouldHide(Settings, DockRunning, Modules.IsPaused)) Guard.HideTaskbar();
+        else KeepTaskbarWithoutDock();
+    }
+
+    private bool DockRunning => Modules.IsRunning(m => m is Dock.DockModule);
+
+    /// <summary>Sans Dock (désactivé, en panne ou en pause), la barre des tâches Windows revient toujours.</summary>
+    private void KeepTaskbarWithoutDock()
+    {
+        if (!Guard.TaskbarHidden || DockRunning) return;
+        Log.Info("Dock absent : barre des tâches Windows réaffichée.");
+        Guard.ShowTaskbar();
     }
 
     private async Task StartMediaAsync()

@@ -496,4 +496,7 @@
   <data name="Widgets.None" xml:space="preserve">
     <value>Aucun widget sur le bureau.</value>
   </data>
+  <data name="Error.Startup" xml:space="preserve">
+    <value>Verger n'a pas pu démarrer. Le bureau Windows est intact. Le détail de l'erreur est dans le journal : {0}</value>
+  </data>
 </root>

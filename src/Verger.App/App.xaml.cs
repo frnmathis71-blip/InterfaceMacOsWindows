@@ -15,6 +15,29 @@ public partial class App : Application
     private VergerController? _controller;
     private Mutex? _instance;
 
+    public App()
+    {
+        // Avant le chargement des thèmes : une erreur à ce stade est consignée et signalée, jamais silencieuse.
+        AppDomain.CurrentDomain.UnhandledException += (_, args) =>
+        {
+            _log.Error("Erreur fatale.", args.ExceptionObject as Exception);
+            _controller?.Guard.RestoreDesktop();
+            ShowStartupError();
+        };
+    }
+
+    private static void ShowStartupError()
+    {
+        try
+        {
+            MessageBox.Show(Strings.Format("Error.Startup", AppPaths.Log), Strings.Get("App.Name"), MessageBoxButton.OK, MessageBoxImage.Error);
+        }
+        catch (Exception)
+        {
+            // Plus rien à faire : l'erreur est déjà dans le journal.
+        }
+    }
+
     protected override void OnStartup(StartupEventArgs e)
     {
         base.OnStartup(e);
@@ -34,17 +57,22 @@ public partial class App : Application
 
         // NF-04 / NF-10 : toute erreur est consignée ; un plantage rend toujours le bureau.
         DispatcherUnhandledException += OnDispatcherUnhandledException;
-        AppDomain.CurrentDomain.UnhandledException += (_, args) =>
-        {
-            _log.Error("Erreur fatale.", args.ExceptionObject as Exception);
-            _controller?.Guard.RestoreDesktop();
-        };
         AppDomain.CurrentDomain.ProcessExit += (_, _) => _controller?.Guard.RestoreDesktop();
         SessionEnding += (_, _) => _controller?.Guard.RestoreDesktop();
 
-        _controller = new VergerController(_log);
-        Modules.ModuleCatalog.Register(_controller);
-        _controller.Start();
+        try
+        {
+            _controller = new VergerController(_log);
+            Modules.ModuleCatalog.Register(_controller);
+            _controller.Start();
+        }
+        catch (Exception ex)
+        {
+            _log.Error("Démarrage impossible.", ex);
+            _controller?.Guard.RestoreDesktop();
+            ShowStartupError();
+            Shutdown();
+        }
     }
 
     private void OnDispatcherUnhandledException(object sender, DispatcherUnhandledExceptionEventArgs e)
