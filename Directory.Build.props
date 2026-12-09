@@ -6,7 +6,7 @@
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <Company>Verger</Company>
     <Product>Verger</Product>
-    <Version>0.1.0</Version>
+    <Version>1.0.0</Version>
     <NeutralLanguage>fr-FR</NeutralLanguage>
   </PropertyGroup>
 </Project>

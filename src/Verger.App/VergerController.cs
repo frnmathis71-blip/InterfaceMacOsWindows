@@ -1,3 +1,4 @@
+using System.Windows.Threading;
 using System.Diagnostics;
 using System.Windows;
 using Verger.App.Services;
@@ -27,6 +28,7 @@ internal sealed class VergerController : IDisposable
     private SettingsWindow? _settingsWindow;
     private WindowTracker? _windows;
     private SystemStatusService? _status;
+    private ResourceWatch? _resources;
     private bool _quitting;
 
     public VergerController(ILog log)
@@ -84,6 +86,9 @@ internal sealed class VergerController : IDisposable
         Modules.Apply(Settings);
         _tray = new TrayIconService(this);
         Log.Info("Verger démarré.");
+        _resources = new ResourceWatch(Log);
+        // NF-03 : mesuré quand le répartiteur n'a plus rien à afficher, donc barre et Dock rendus.
+        Application.Current.Dispatcher.BeginInvoke(DispatcherPriority.ContextIdle, () => _resources?.ReportStartup());
     }
 
     /// <summary>Enregistre les réglages modifiés et les applique aussitôt.</summary>
@@ -196,6 +201,8 @@ internal sealed class VergerController : IDisposable
 
     public void Dispose()
     {
+        _resources?.Dispose();
+        _resources = null;
         _tray?.Dispose();
         _hotkeys?.Dispose();
         _windows?.Dispose();

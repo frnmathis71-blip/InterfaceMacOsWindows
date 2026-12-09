@@ -141,6 +141,7 @@ public partial class DockWindow : Window
     private void OnIconsMouseMove(object sender, MouseEventArgs e)
     {
         if (Settings.Magnification <= 1) return;
+        ResourceWatch.Animating = true; // NF-01 : budget processeur « en animation »
         var position = e.GetPosition(Plate);
         var along = Vertical ? position.Y : position.X;
         // Position ramenée au Dock au repos, centré sur le même milieu.
@@ -154,6 +155,7 @@ public partial class DockWindow : Window
 
     private void OnIconsMouseLeave(object sender, MouseEventArgs e)
     {
+        ResourceWatch.Animating = false;
         var duration = DesignTokens.AnimationDuration("DurationMagnify", ReduceMotion);
         foreach (var view in Views) view.SetScale(1, duration);
     }
@@ -326,6 +328,13 @@ public partial class DockWindow : Window
         Slide.BeginAnimation(property, duration == TimeSpan.Zero ? null : new DoubleAnimation(value, duration) { EasingFunction = new CubicEase { EasingMode = EasingMode.EaseInOut } });
         if (duration == TimeSpan.Zero) Slide.SetValue(property, value);
         if (_edge is not null) _edge.Visibility = visible ? Visibility.Collapsed : Visibility.Visible;
+    }
+
+    /// <summary>NF-09 : une appli en plein écran sur cet écran (jeu, vidéo) passe devant ; le Dock s'efface.</summary>
+    internal void SetFullscreen(bool fullscreen)
+    {
+        Visibility = fullscreen ? Visibility.Hidden : Visibility.Visible;
+        if (_edge is not null) _edge.Visibility = fullscreen || _autoHide.Visible ? Visibility.Collapsed : Visibility.Visible;
     }
 
     protected override void OnClosed(EventArgs e)
