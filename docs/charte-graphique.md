@@ -214,7 +214,10 @@ grossissement réglé et `R` = `DockMagnificationRange`.
   (remplissage blanc en sombre, `Accent` en clair), tuile musique en bas.
 - **Dock** (DK) : fond `DockBackground` flouté, rayon 18, bordure 1 px, icônes 48 px espacées
   de 8, point de 4 px sous les applis ouvertes, séparateur vertical 1 px avant l'icône Menu
-  Démarrer et la Corbeille, info-bulle au-dessus de l'icône survolée.
+  Démarrer et la Corbeille, info-bulle au-dessus de l'icône survolée (fond `MenuBackground`, rayon 8,
+  `FontBody`). Pastille de notification (DK-10) : fond `Danger`, hauteur 18, rayon 9, texte `FontCaption`
+  SemiBold `TextOnAccent`, au coin haut droit de l'icône ; « 99+ » au-delà de 99. Rebond au lancement :
+  deux rebonds de `DockBounceHeight` en `DockBounceDuration`.
 - **Widget** : fond `SurfaceBackground` flouté, rayon 16, bordure 1 px, marge intérieure 20,
   titre `FontTitle`. Jauges : hauteur 6, rayon 3, fond `TrackBackground`.
 - **Menu Démarrer** (MD) : plein écran, flou + `LaunchpadOverlay`, champ de recherche centré

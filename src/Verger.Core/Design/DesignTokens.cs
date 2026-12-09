@@ -201,7 +201,11 @@ public static class DesignTokens
     public static IReadOnlyDictionary<string, string> ThemeColors(ThemeKind theme) =>
         theme == ThemeKind.Dark ? DarkColors : LightColors;
 
-    public static double Dimension(string key) => Dimensions[key];
+    /// <summary>Dimension ou pas d'espacement (§ 4).</summary>
+    public static double Dimension(string key) =>
+        Dimensions.TryGetValue(key, out var value) ? value
+        : Spacing.TryGetValue(key, out var space) ? space
+        : throw new KeyNotFoundException($"Jeton « {key} » absent de la charte (§ 4).");
 
     /// <summary>Durée d'animation effective : 0 quand « Réduire les animations » est actif (NF-11).</summary>
     public static TimeSpan AnimationDuration(string key, bool reduceMotion) =>

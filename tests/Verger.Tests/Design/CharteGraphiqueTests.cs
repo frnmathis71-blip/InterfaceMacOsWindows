@@ -92,6 +92,14 @@ public class CharteGraphiqueTests
     }
 
     [Fact]
+    public void Dimension_couvre_les_dimensions_et_l_echelle_d_espacement()
+    {
+        Assert.Equal(32, DesignTokens.Dimension("Space8"));
+        Assert.Equal(28, DesignTokens.Dimension("MenuBarHeight"));
+        Assert.Throws<KeyNotFoundException>(() => DesignTokens.Dimension("Inconnu"));
+    }
+
+    [Fact]
     public void Reduire_les_animations_annule_toutes_les_durees()
     {
         foreach (var key in DesignTokens.Animations.Keys.Where(k => k.StartsWith("Duration")))

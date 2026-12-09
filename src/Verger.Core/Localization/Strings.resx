@@ -277,4 +277,64 @@
   <data name="MenuBar.Logo" xml:space="preserve">
     <value>Menu Verger</value>
   </data>
+  <data name="Dock.StartMenu" xml:space="preserve">
+    <value>Menu Démarrer</value>
+  </data>
+  <data name="Dock.Trash" xml:space="preserve">
+    <value>Corbeille</value>
+  </data>
+  <data name="Dock.EmptyTrash" xml:space="preserve">
+    <value>Vider la Corbeille</value>
+  </data>
+  <data name="Dock.KeepInDock" xml:space="preserve">
+    <value>Garder dans le Dock</value>
+  </data>
+  <data name="Dock.RemoveFromDock" xml:space="preserve">
+    <value>Retirer du Dock</value>
+  </data>
+  <data name="Dock.ShowInExplorer" xml:space="preserve">
+    <value>Afficher dans l'Explorateur</value>
+  </data>
+  <data name="Dock.Quit" xml:space="preserve">
+    <value>Quitter</value>
+  </data>
+  <data name="Dock.Size" xml:space="preserve">
+    <value>Taille</value>
+  </data>
+  <data name="Dock.Small" xml:space="preserve">
+    <value>Petite</value>
+  </data>
+  <data name="Dock.Large" xml:space="preserve">
+    <value>Grande</value>
+  </data>
+  <data name="Dock.Magnification" xml:space="preserve">
+    <value>Agrandissement au survol</value>
+  </data>
+  <data name="Dock.MagnificationOff" xml:space="preserve">
+    <value>Désactivé</value>
+  </data>
+  <data name="Dock.MagnificationMax" xml:space="preserve">
+    <value>Maximal</value>
+  </data>
+  <data name="Dock.AutoHide" xml:space="preserve">
+    <value>Masquer et afficher automatiquement le Dock</value>
+  </data>
+  <data name="Dock.AllScreens" xml:space="preserve">
+    <value>Afficher le Dock sur chaque écran</value>
+  </data>
+  <data name="Dock.AnimateLaunch" xml:space="preserve">
+    <value>Animer l'ouverture des applications</value>
+  </data>
+  <data name="Dock.Position" xml:space="preserve">
+    <value>Position</value>
+  </data>
+  <data name="Dock.Left" xml:space="preserve">
+    <value>Gauche</value>
+  </data>
+  <data name="Dock.Bottom" xml:space="preserve">
+    <value>Bas</value>
+  </data>
+  <data name="Dock.Right" xml:space="preserve">
+    <value>Droite</value>
+  </data>
 </root>
