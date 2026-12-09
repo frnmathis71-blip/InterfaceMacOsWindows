@@ -1,6 +1,7 @@
 <Application x:Class="Verger.App.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ui="clr-namespace:Verger.App.SettingsUi"
              ShutdownMode="OnExplicitShutdown">
     <Application.Resources>
         <ResourceDictionary>
@@ -8,7 +9,10 @@
                 <ResourceDictionary Source="Themes/Tokens.xaml" />
                 <!-- Remplacé à chaud par ThemeManager (RG-03). -->
                 <ResourceDictionary Source="Themes/Colors.Dark.xaml" />
+                <ResourceDictionary Source="Themes/Controls.xaml" />
             </ResourceDictionary.MergedDictionaries>
+            <ui:EnumIsConverter x:Key="EnumIs" />
+            <ui:GestureTextConverter x:Key="GestureText" />
         </ResourceDictionary>
     </Application.Resources>
 </Application>

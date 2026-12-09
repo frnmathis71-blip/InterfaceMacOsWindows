@@ -21,6 +21,7 @@ public static class DesignTokens
     {
         ["Accent"] = "#3B82F6",
         ["AccentStrong"] = "#2563EB",
+        ["TextOnAccent"] = "#FFFFFF",
         ["Danger"] = "#E5483D",
         ["Warning"] = "#E7A217",
         ["Success"] = "#22C55E",
@@ -163,6 +164,11 @@ public static class DesignTokens
         ["SettingsSidebarWidth"] = 220,
         ["SettingsRowHeight"] = 48,
         ["ControlCenterWidth"] = 320,
+        ["ControlHeight"] = 32,
+        ["ButtonHeight"] = 40,
+        ["ToggleWidth"] = 40,
+        ["ToggleHeight"] = 24,
+        ["TabBadgeSize"] = 24,
     };
 
     /// <summary>Rayons et bordure (§ 5). RadiusIcon est un ratio de la taille d'icône.</summary>

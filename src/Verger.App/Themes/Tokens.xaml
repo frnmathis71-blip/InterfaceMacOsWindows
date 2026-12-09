@@ -55,6 +55,11 @@
     <sys:Double x:Key="SettingsSidebarWidth">220</sys:Double>
     <sys:Double x:Key="SettingsRowHeight">48</sys:Double>
     <sys:Double x:Key="ControlCenterWidth">320</sys:Double>
+    <sys:Double x:Key="ControlHeight">32</sys:Double>
+    <sys:Double x:Key="ButtonHeight">40</sys:Double>
+    <sys:Double x:Key="ToggleWidth">40</sys:Double>
+    <sys:Double x:Key="ToggleHeight">24</sys:Double>
+    <sys:Double x:Key="TabBadgeSize">24</sys:Double>
     <!-- Formes — charte § 5 -->
     <CornerRadius x:Key="RadiusMenu">8</CornerRadius>
     <CornerRadius x:Key="RadiusTile">12</CornerRadius>
@@ -73,6 +78,7 @@
     <!-- Accent et couleurs sémantiques — charte § 2.1 -->
     <Color x:Key="Accent">#3B82F6</Color>
     <Color x:Key="AccentStrong">#2563EB</Color>
+    <Color x:Key="TextOnAccent">#FFFFFF</Color>
     <Color x:Key="Danger">#E5483D</Color>
     <Color x:Key="Warning">#E7A217</Color>
     <Color x:Key="Success">#22C55E</Color>
@@ -83,6 +89,7 @@
     <Color x:Key="WindowZoom">#28C840</Color>
     <SolidColorBrush x:Key="AccentBrush" Color="{StaticResource Accent}" />
     <SolidColorBrush x:Key="AccentStrongBrush" Color="{StaticResource AccentStrong}" />
+    <SolidColorBrush x:Key="TextOnAccentBrush" Color="{StaticResource TextOnAccent}" />
     <SolidColorBrush x:Key="DangerBrush" Color="{StaticResource Danger}" />
     <SolidColorBrush x:Key="WarningBrush" Color="{StaticResource Warning}" />
     <SolidColorBrush x:Key="SuccessBrush" Color="{StaticResource Success}" />
