@@ -1,0 +1,121 @@
+<!-- Généré depuis DesignTokens ; vérifié par CharteGraphiqueTests. -->
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=System.Runtime">
+    <!-- Typographie — charte § 3 -->
+    <FontFamily x:Key="FontFamily">Segoe UI Variable Text, Inter, Segoe UI</FontFamily>
+    <FontFamily x:Key="FontFamilyDisplay">Segoe UI Variable Display, Inter, Segoe UI</FontFamily>
+    <sys:Double x:Key="FontMenuBar">13</sys:Double>
+    <sys:Double x:Key="FontCaption">11</sys:Double>
+    <sys:Double x:Key="FontBody">13</sys:Double>
+    <sys:Double x:Key="FontLabel">12</sys:Double>
+    <sys:Double x:Key="FontTitle">15</sys:Double>
+    <sys:Double x:Key="FontSearch">15</sys:Double>
+    <sys:Double x:Key="FontSettingsBody">14</sys:Double>
+    <sys:Double x:Key="FontSettingsSection">17</sys:Double>
+    <sys:Double x:Key="FontSettingsTitle">26</sys:Double>
+    <sys:Double x:Key="FontTemperature">40</sys:Double>
+    <sys:Double x:Key="FontClock">64</sys:Double>
+    <!-- Espacements et dimensions — charte § 4 -->
+    <sys:Double x:Key="Space1">4</sys:Double>
+    <sys:Double x:Key="Space2">8</sys:Double>
+    <sys:Double x:Key="Space3">12</sys:Double>
+    <sys:Double x:Key="Space4">16</sys:Double>
+    <sys:Double x:Key="Space5">20</sys:Double>
+    <sys:Double x:Key="Space6">24</sys:Double>
+    <sys:Double x:Key="Space8">32</sys:Double>
+    <sys:Double x:Key="MenuBarHeight">28</sys:Double>
+    <sys:Double x:Key="MenuBarPaddingX">12</sys:Double>
+    <sys:Double x:Key="MenuBarItemSpacing">16</sys:Double>
+    <sys:Double x:Key="MenuItemHeight">24</sys:Double>
+    <sys:Double x:Key="MenuPadding">6</sys:Double>
+    <sys:Double x:Key="DockIconSize">48</sys:Double>
+    <sys:Double x:Key="DockIconSizeMin">32</sys:Double>
+    <sys:Double x:Key="DockIconSizeMax">96</sys:Double>
+    <sys:Double x:Key="DockMagnificationMax">2.0</sys:Double>
+    <sys:Double x:Key="DockMagnificationDefault">1.5</sys:Double>
+    <sys:Double x:Key="DockMagnificationRange">3</sys:Double>
+    <sys:Double x:Key="DockPadding">8</sys:Double>
+    <sys:Double x:Key="DockItemSpacing">8</sys:Double>
+    <sys:Double x:Key="DockBottomMargin">8</sys:Double>
+    <sys:Double x:Key="DockIndicatorSize">4</sys:Double>
+    <sys:Double x:Key="DockAutoHideRevealZone">2</sys:Double>
+    <sys:Double x:Key="WidgetMargin">32</sys:Double>
+    <sys:Double x:Key="WidgetGap">16</sys:Double>
+    <sys:Double x:Key="WidgetPadding">20</sys:Double>
+    <sys:Double x:Key="WidgetWidthSmall">300</sys:Double>
+    <sys:Double x:Key="WidgetWidthLarge">420</sys:Double>
+    <sys:Double x:Key="LaunchpadIconSize">80</sys:Double>
+    <sys:Double x:Key="LaunchpadColumns">7</sys:Double>
+    <sys:Double x:Key="LaunchpadRows">5</sys:Double>
+    <sys:Double x:Key="LaunchpadSearchWidth">420</sys:Double>
+    <sys:Double x:Key="LaunchpadSearchHeight">40</sys:Double>
+    <sys:Double x:Key="SettingsWidth">1000</sys:Double>
+    <sys:Double x:Key="SettingsHeight">650</sys:Double>
+    <sys:Double x:Key="SettingsSidebarWidth">220</sys:Double>
+    <sys:Double x:Key="SettingsRowHeight">48</sys:Double>
+    <sys:Double x:Key="ControlCenterWidth">320</sys:Double>
+    <!-- Formes — charte § 5 -->
+    <CornerRadius x:Key="RadiusMenu">8</CornerRadius>
+    <CornerRadius x:Key="RadiusTile">12</CornerRadius>
+    <CornerRadius x:Key="RadiusWidget">16</CornerRadius>
+    <CornerRadius x:Key="RadiusDock">18</CornerRadius>
+    <sys:Double x:Key="RadiusIconRatio">0.225</sys:Double>
+    <Thickness x:Key="BorderThickness">1</Thickness>
+    <!-- Animations — charte § 6 -->
+    <Duration x:Key="DurationMenu">0:0:0.200</Duration>
+    <Duration x:Key="DurationLaunchpad">0:0:0.250</Duration>
+    <Duration x:Key="DurationDockHide">0:0:0.300</Duration>
+    <Duration x:Key="DurationMagnify">0:0:0.120</Duration>
+    <sys:Double x:Key="DockBounceHeight">24</sys:Double>
+    <Duration x:Key="DockBounceDuration">0:0:0.600</Duration>
+    <sys:Double x:Key="SpringDamping">0.7</sys:Double>
+    <!-- Accent et couleurs sémantiques — charte § 2.1 -->
+    <Color x:Key="Accent">#3B82F6</Color>
+    <Color x:Key="AccentStrong">#2563EB</Color>
+    <Color x:Key="Danger">#E5483D</Color>
+    <Color x:Key="Warning">#E7A217</Color>
+    <Color x:Key="Success">#22C55E</Color>
+    <Color x:Key="Memory">#A855F7</Color>
+    <Color x:Key="ToggleOff">#D0D0D5</Color>
+    <Color x:Key="WindowClose">#FF5F57</Color>
+    <Color x:Key="WindowMinimize">#FEBC2E</Color>
+    <Color x:Key="WindowZoom">#28C840</Color>
+    <SolidColorBrush x:Key="AccentBrush" Color="{StaticResource Accent}" />
+    <SolidColorBrush x:Key="AccentStrongBrush" Color="{StaticResource AccentStrong}" />
+    <SolidColorBrush x:Key="DangerBrush" Color="{StaticResource Danger}" />
+    <SolidColorBrush x:Key="WarningBrush" Color="{StaticResource Warning}" />
+    <SolidColorBrush x:Key="SuccessBrush" Color="{StaticResource Success}" />
+    <SolidColorBrush x:Key="MemoryBrush" Color="{StaticResource Memory}" />
+    <SolidColorBrush x:Key="ToggleOffBrush" Color="{StaticResource ToggleOff}" />
+    <SolidColorBrush x:Key="WindowCloseBrush" Color="{StaticResource WindowClose}" />
+    <SolidColorBrush x:Key="WindowMinimizeBrush" Color="{StaticResource WindowMinimize}" />
+    <SolidColorBrush x:Key="WindowZoomBrush" Color="{StaticResource WindowZoom}" />
+    <!-- Tuiles d'icônes génériques — charte § 2.5 -->
+    <Color x:Key="TileFiles">#3B82F6</Color>
+    <Color x:Key="TileBrowser">#F97316</Color>
+    <Color x:Key="TileMusic">#EC4899</Color>
+    <Color x:Key="TileMessages">#22C55E</Color>
+    <Color x:Key="TileMail">#2563EB</Color>
+    <Color x:Key="TileCalendar">#E5483D</Color>
+    <Color x:Key="TilePhotos">#A855F7</Color>
+    <Color x:Key="TileTerminal">#1F2937</Color>
+    <Color x:Key="TileSettings">#6B7280</Color>
+    <Color x:Key="TileLaunchpad">#6366F1</Color>
+    <Color x:Key="TileTrashDark">#4E4D57</Color>
+    <Color x:Key="TileTrashLight">#A1A1AA</Color>
+    <SolidColorBrush x:Key="TileFilesBrush" Color="{StaticResource TileFiles}" />
+    <SolidColorBrush x:Key="TileBrowserBrush" Color="{StaticResource TileBrowser}" />
+    <SolidColorBrush x:Key="TileMusicBrush" Color="{StaticResource TileMusic}" />
+    <SolidColorBrush x:Key="TileMessagesBrush" Color="{StaticResource TileMessages}" />
+    <SolidColorBrush x:Key="TileMailBrush" Color="{StaticResource TileMail}" />
+    <SolidColorBrush x:Key="TileCalendarBrush" Color="{StaticResource TileCalendar}" />
+    <SolidColorBrush x:Key="TilePhotosBrush" Color="{StaticResource TilePhotos}" />
+    <SolidColorBrush x:Key="TileTerminalBrush" Color="{StaticResource TileTerminal}" />
+    <SolidColorBrush x:Key="TileSettingsBrush" Color="{StaticResource TileSettings}" />
+    <SolidColorBrush x:Key="TileLaunchpadBrush" Color="{StaticResource TileLaunchpad}" />
+    <SolidColorBrush x:Key="TileTrashDarkBrush" Color="{StaticResource TileTrashDark}" />
+    <SolidColorBrush x:Key="TileTrashLightBrush" Color="{StaticResource TileTrashLight}" />
+    <!-- Logo Verger — charte § 1 : fruit stylisé (cercle, tige, feuille), jamais une pomme croquée -->
+    <Geometry x:Key="VergerLogoGeometry">M8,5 A5,5 0 1 1 7.99,5 Z M8,5 L8.8,1.5 M8.8,2.6 C10,1.2 11.8,1.2 12.6,2 C11.6,3.2 10,3.4 8.8,2.6 Z</Geometry>
+</ResourceDictionary>
