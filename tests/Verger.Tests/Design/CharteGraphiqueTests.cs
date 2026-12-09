@@ -56,6 +56,7 @@ public class CharteGraphiqueTests
     {
         AssertSameNumbers(DesignTokens.FontSizes, CharteDocument.TokenRows(_charte.Section("3.")));
         Assert.Contains($"`FontFamily` = `{DesignTokens.FontFamily}`", _charte.Section("3.").Replace("\n", " "));
+        Assert.Contains($"`IconFontFamily` = `{DesignTokens.IconFontFamily}`", _charte.Section("3.").Replace("\n", " "));
     }
 
     [Fact]

@@ -5,6 +5,6 @@ internal static class ModuleCatalog
 {
     public static void Register(VergerController controller)
     {
-        _ = controller;
+        controller.AddModule(new MenuBar.MenuBarModule(controller));
     }
 }

@@ -145,4 +145,136 @@
   <data name="Error.AlreadyRunning" xml:space="preserve">
     <value>Verger est déjà ouvert.</value>
   </data>
+  <data name="Menu.File" xml:space="preserve">
+    <value>Fichier</value>
+  </data>
+  <data name="Menu.Edit" xml:space="preserve">
+    <value>Édition</value>
+  </data>
+  <data name="Menu.View" xml:space="preserve">
+    <value>Affichage</value>
+  </data>
+  <data name="Menu.New" xml:space="preserve">
+    <value>Nouveau</value>
+  </data>
+  <data name="Menu.Open" xml:space="preserve">
+    <value>Ouvrir…</value>
+  </data>
+  <data name="Menu.Save" xml:space="preserve">
+    <value>Enregistrer</value>
+  </data>
+  <data name="Menu.Print" xml:space="preserve">
+    <value>Imprimer…</value>
+  </data>
+  <data name="Menu.CloseWindow" xml:space="preserve">
+    <value>Fermer la fenêtre</value>
+  </data>
+  <data name="Menu.Undo" xml:space="preserve">
+    <value>Annuler</value>
+  </data>
+  <data name="Menu.Redo" xml:space="preserve">
+    <value>Rétablir</value>
+  </data>
+  <data name="Menu.Cut" xml:space="preserve">
+    <value>Couper</value>
+  </data>
+  <data name="Menu.Copy" xml:space="preserve">
+    <value>Copier</value>
+  </data>
+  <data name="Menu.Paste" xml:space="preserve">
+    <value>Coller</value>
+  </data>
+  <data name="Menu.SelectAll" xml:space="preserve">
+    <value>Tout sélectionner</value>
+  </data>
+  <data name="Menu.Find" xml:space="preserve">
+    <value>Rechercher</value>
+  </data>
+  <data name="Menu.ZoomIn" xml:space="preserve">
+    <value>Zoom avant</value>
+  </data>
+  <data name="Menu.ZoomOut" xml:space="preserve">
+    <value>Zoom arrière</value>
+  </data>
+  <data name="Menu.FullScreen" xml:space="preserve">
+    <value>Plein écran</value>
+  </data>
+  <data name="Action.AboutPc" xml:space="preserve">
+    <value>À propos de ce PC</value>
+  </data>
+  <data name="Action.Settings" xml:space="preserve">
+    <value>Paramètres</value>
+  </data>
+  <data name="Action.Explorer" xml:space="preserve">
+    <value>Explorateur</value>
+  </data>
+  <data name="Action.Sleep" xml:space="preserve">
+    <value>Veille</value>
+  </data>
+  <data name="Action.Restart" xml:space="preserve">
+    <value>Redémarrer</value>
+  </data>
+  <data name="Action.ShutDown" xml:space="preserve">
+    <value>Arrêter</value>
+  </data>
+  <data name="App.Desktop" xml:space="preserve">
+    <value>Bureau</value>
+  </data>
+  <data name="App.FileExplorer" xml:space="preserve">
+    <value>Explorateur de fichiers</value>
+  </data>
+  <data name="State.On" xml:space="preserve">
+    <value>Activé</value>
+  </data>
+  <data name="State.Off" xml:space="preserve">
+    <value>Désactivé</value>
+  </data>
+  <data name="Media.UnknownArtist" xml:space="preserve">
+    <value>Artiste inconnu</value>
+  </data>
+  <data name="Media.Nothing" xml:space="preserve">
+    <value>Aucune lecture en cours</value>
+  </data>
+  <data name="ControlCenter.Title" xml:space="preserve">
+    <value>Centre de contrôle</value>
+  </data>
+  <data name="ControlCenter.Wifi" xml:space="preserve">
+    <value>Wi-Fi</value>
+  </data>
+  <data name="ControlCenter.Bluetooth" xml:space="preserve">
+    <value>Bluetooth</value>
+  </data>
+  <data name="ControlCenter.DoNotDisturb" xml:space="preserve">
+    <value>Ne pas déranger</value>
+  </data>
+  <data name="ControlCenter.DarkMode" xml:space="preserve">
+    <value>Mode sombre</value>
+  </data>
+  <data name="ControlCenter.Brightness" xml:space="preserve">
+    <value>Luminosité</value>
+  </data>
+  <data name="ControlCenter.Volume" xml:space="preserve">
+    <value>Volume</value>
+  </data>
+  <data name="MenuBar.ClockFormat" xml:space="preserve">
+    <value>Format de la date et de l'heure</value>
+  </data>
+  <data name="MenuBar.ClockFormatHint" xml:space="preserve">
+    <value>Format .NET, par exemple « ddd d MMM HH:mm » ou « dddd d MMMM HH:mm:ss ».</value>
+  </data>
+  <data name="MenuBar.ShowBattery" xml:space="preserve">
+    <value>Afficher la batterie</value>
+  </data>
+  <data name="MenuBar.ShowWifi" xml:space="preserve">
+    <value>Afficher le Wi-Fi</value>
+  </data>
+  <data name="MenuBar.ShowVolume" xml:space="preserve">
+    <value>Afficher le volume</value>
+  </data>
+  <data name="MenuBar.HideInFullscreen" xml:space="preserve">
+    <value>Masquer la barre quand une appli est en plein écran</value>
+  </data>
+  <data name="MenuBar.Logo" xml:space="preserve">
+    <value>Menu Verger</value>
+  </data>
 </root>

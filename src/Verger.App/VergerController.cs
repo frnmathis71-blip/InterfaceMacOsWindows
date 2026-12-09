@@ -25,6 +25,8 @@ internal sealed class VergerController : IDisposable
     private HotkeyService? _hotkeys;
     private TrayIconService? _tray;
     private SettingsWindow? _settingsWindow;
+    private WindowTracker? _windows;
+    private SystemStatusService? _status;
     private bool _quitting;
 
     public VergerController(ILog log)
@@ -43,6 +45,9 @@ internal sealed class VergerController : IDisposable
     public AppBarRegistry AppBars { get; }
     public ModuleHost Modules { get; }
     public ScreenService? Screens { get; private set; }
+    public WindowTracker Windows => _windows ?? throw new InvalidOperationException("Verger n'est pas démarré.");
+    public SystemStatusService Status => _status ?? throw new InvalidOperationException("Verger n'est pas démarré.");
+    public MediaService Media { get; } = new();
     public ThemeManager Theme => _theme ?? throw new InvalidOperationException("Verger n'est pas démarré.");
     public bool TaskbarHidden => Guard.TaskbarHidden;
     public bool IsPaused => Modules.IsPaused;
@@ -61,6 +66,9 @@ internal sealed class VergerController : IDisposable
 
         _theme = new ThemeManager(Settings.Appearance.Theme);
         Screens = new ScreenService();
+        _windows = new WindowTracker();
+        _status = new SystemStatusService();
+        _ = StartMediaAsync();
         _startup.Apply(Settings.General.LaunchAtStartup, AppPaths.Executable);
 
         _hotkeys = new HotkeyService();
@@ -155,6 +163,18 @@ internal sealed class VergerController : IDisposable
         if (Settings.Dock.Enabled && Settings.Dock.HideWindowsTaskbar) Guard.HideTaskbar();
     }
 
+    private async Task StartMediaAsync()
+    {
+        try
+        {
+            await Media.StartAsync();
+        }
+        catch (Exception ex)
+        {
+            Log.Error("Contrôles média de Windows indisponibles.", ex);
+        }
+    }
+
     private void StartWatchdog()
     {
         try
@@ -173,6 +193,10 @@ internal sealed class VergerController : IDisposable
     {
         _tray?.Dispose();
         _hotkeys?.Dispose();
+        _windows?.Dispose();
+        _status?.Dispose();
+        _windows = null;
+        _status = null;
         Screens?.Dispose();
         _theme?.Dispose();
         _tray = null;

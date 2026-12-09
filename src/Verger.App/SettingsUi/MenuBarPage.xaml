@@ -5,9 +5,29 @@
     <StackPanel>
         <TextBlock Style="{StaticResource SettingsPageTitle}" Text="{loc:Tr Tab.MenuBar}" />
         <Border Style="{StaticResource SettingsCard}"><StackPanel>
-                <Border Style="{StaticResource SettingsRowLast}"><DockPanel>
+                <Border Style="{StaticResource SettingsRow}"><DockPanel>
                     <CheckBox DockPanel.Dock="Right" Style="{StaticResource ToggleSwitch}" Margin="16,0,0,0" IsChecked="{Binding MenuBar.Enabled, NotifyOnSourceUpdated=True}" />
                     <StackPanel VerticalAlignment="Center"><TextBlock Style="{StaticResource SettingsLabel}" Text="{loc:Tr MenuBar.Enabled}" /></StackPanel>
+                </DockPanel></Border>
+                <Border Style="{StaticResource SettingsRow}"><DockPanel>
+                    <TextBox DockPanel.Dock="Right" Style="{StaticResource TextField}" Margin="16,0,0,0" Text="{Binding MenuBar.ClockFormat, UpdateSourceTrigger=LostFocus, NotifyOnSourceUpdated=True}" />
+                    <StackPanel VerticalAlignment="Center"><TextBlock Style="{StaticResource SettingsLabel}" Text="{loc:Tr MenuBar.ClockFormat}" /><TextBlock Style="{StaticResource SettingsHint}" Text="{loc:Tr MenuBar.ClockFormatHint}" /></StackPanel>
+                </DockPanel></Border>
+                <Border Style="{StaticResource SettingsRow}"><DockPanel>
+                    <CheckBox DockPanel.Dock="Right" Style="{StaticResource ToggleSwitch}" Margin="16,0,0,0" IsChecked="{Binding MenuBar.ShowWifi, NotifyOnSourceUpdated=True}" />
+                    <StackPanel VerticalAlignment="Center"><TextBlock Style="{StaticResource SettingsLabel}" Text="{loc:Tr MenuBar.ShowWifi}" /></StackPanel>
+                </DockPanel></Border>
+                <Border Style="{StaticResource SettingsRow}"><DockPanel>
+                    <CheckBox DockPanel.Dock="Right" Style="{StaticResource ToggleSwitch}" Margin="16,0,0,0" IsChecked="{Binding MenuBar.ShowVolume, NotifyOnSourceUpdated=True}" />
+                    <StackPanel VerticalAlignment="Center"><TextBlock Style="{StaticResource SettingsLabel}" Text="{loc:Tr MenuBar.ShowVolume}" /></StackPanel>
+                </DockPanel></Border>
+                <Border Style="{StaticResource SettingsRow}"><DockPanel>
+                    <CheckBox DockPanel.Dock="Right" Style="{StaticResource ToggleSwitch}" Margin="16,0,0,0" IsChecked="{Binding MenuBar.ShowBattery, NotifyOnSourceUpdated=True}" />
+                    <StackPanel VerticalAlignment="Center"><TextBlock Style="{StaticResource SettingsLabel}" Text="{loc:Tr MenuBar.ShowBattery}" /></StackPanel>
+                </DockPanel></Border>
+                <Border Style="{StaticResource SettingsRowLast}"><DockPanel>
+                    <CheckBox DockPanel.Dock="Right" Style="{StaticResource ToggleSwitch}" Margin="16,0,0,0" IsChecked="{Binding MenuBar.HideInFullscreen, NotifyOnSourceUpdated=True}" />
+                    <StackPanel VerticalAlignment="Center"><TextBlock Style="{StaticResource SettingsLabel}" Text="{loc:Tr MenuBar.HideInFullscreen}" /></StackPanel>
                 </DockPanel></Border>
         </StackPanel></Border>
     </StackPanel>

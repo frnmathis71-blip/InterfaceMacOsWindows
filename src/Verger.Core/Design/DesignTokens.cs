@@ -15,6 +15,7 @@ public static class DesignTokens
 {
     public const string FontFamily = "Segoe UI Variable Text, Inter, Segoe UI";
     public const string FontFamilyDisplay = "Segoe UI Variable Display, Inter, Segoe UI";
+    public const string IconFontFamily = "Segoe Fluent Icons, Segoe MDL2 Assets";
 
     /// <summary>Accent et couleurs sémantiques, identiques dans les deux thèmes (§ 2.1).</summary>
     public static IReadOnlyDictionary<string, string> SemanticColors { get; } = new Dictionary<string, string>
@@ -50,6 +51,7 @@ public static class DesignTokens
         ["WindowContent"] = "#1C1C26",
         ["CardBackground"] = "#2A2A36",
         ["LaunchpadOverlay"] = "#99000000",
+        ["SliderFill"] = "#F5F5F7",
     };
 
     /// <summary>Couleurs du thème clair (§ 2.3).</summary>
@@ -70,6 +72,7 @@ public static class DesignTokens
         ["WindowContent"] = "#FFFFFF",
         ["CardBackground"] = "#F5F5F7",
         ["LaunchpadOverlay"] = "#66FFFFFF",
+        ["SliderFill"] = "#3B82F6",
     };
 
     /// <summary>Tuiles d'icônes génériques (§ 2.5).</summary>
@@ -116,6 +119,7 @@ public static class DesignTokens
         ["FontSettingsTitle"] = 26,
         ["FontTemperature"] = 40,
         ["FontClock"] = 64,
+        ["FontIcon"] = 16,
     };
 
     /// <summary>Échelle d'espacement (§ 4).</summary>
