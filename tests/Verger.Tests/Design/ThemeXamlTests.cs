@@ -47,6 +47,7 @@ public partial class ThemeXamlTests
         var fonts = XamlResources.Values(doc, "FontFamily");
         Assert.Equal(DesignTokens.FontFamily, fonts["FontFamily"]);
         Assert.Equal(DesignTokens.FontFamilyDisplay, fonts["FontFamilyDisplay"]);
+        Assert.Equal(DesignTokens.IconFontFamily, fonts["IconFontFamily"]);
     }
 
     [Fact]

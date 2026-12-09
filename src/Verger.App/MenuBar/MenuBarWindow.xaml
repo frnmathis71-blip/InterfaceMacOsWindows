@@ -1,0 +1,44 @@
+<Window x:Class="Verger.App.MenuBar.MenuBarWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:loc="clr-namespace:Verger.App.Localization"
+        Title="{loc:Tr App.Name}" WindowStyle="None" ResizeMode="NoResize" ShowInTaskbar="False" Topmost="True"
+        ShowActivated="False" Height="{StaticResource MenuBarHeight}"
+        Background="{DynamicResource BarBackgroundBrush}" FontFamily="{StaticResource FontFamily}">
+    <WindowChrome.WindowChrome>
+        <WindowChrome CaptionHeight="0" GlassFrameThickness="-1" ResizeBorderThickness="0" UseAeroCaptionButtons="False" />
+    </WindowChrome.WindowChrome>
+    <!-- BM-01 : barre fixe, translucide floutée, bordure basse 1 px -->
+    <Border BorderBrush="{DynamicResource BorderBrush}" BorderThickness="0,0,0,1">
+        <DockPanel Margin="4,0">
+            <!-- BM-06 : à droite, Wi-Fi, volume, batterie, Centre de contrôle, date et heure -->
+            <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+                <Button x:Name="Wifi" Style="{StaticResource BarButton}" Click="OnOpenControlCenter"><TextBlock x:Name="WifiGlyph" Style="{StaticResource BarIcon}" /></Button>
+                <Button x:Name="Volume" Style="{StaticResource BarButton}" Click="OnOpenControlCenter"><TextBlock x:Name="VolumeGlyph" Style="{StaticResource BarIcon}" /></Button>
+                <Button x:Name="Battery" Style="{StaticResource BarButton}" Focusable="False">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock x:Name="BatteryText" Style="{StaticResource BarText}" Margin="0,0,6,0" />
+                        <TextBlock x:Name="BatteryGlyph" Style="{StaticResource BarIcon}" FontSize="{StaticResource FontIcon}" />
+                    </StackPanel>
+                </Button>
+                <ToggleButton x:Name="ControlCenterButton" Style="{StaticResource BarButton}" Click="OnOpenControlCenter" ToolTip="{loc:Tr ControlCenter.Title}">
+                    <TextBlock x:Name="ControlCenterGlyph" Style="{StaticResource BarIcon}" />
+                </ToggleButton>
+                <Button Style="{StaticResource BarButton}" Click="OnClockClick"><TextBlock x:Name="Clock" Style="{StaticResource BarText}" /></Button>
+            </StackPanel>
+            <!-- BM-03, BM-04, BM-05 : logo, appli active, menus génériques -->
+            <StackPanel Orientation="Horizontal">
+                <Button x:Name="Logo" Style="{StaticResource BarButton}" Click="OnLogoClick" ToolTip="{loc:Tr MenuBar.Logo}">
+                    <Path Data="{StaticResource VergerLogoGeometry}" Stroke="{DynamicResource TextPrimaryBrush}" StrokeThickness="1.4"
+                          Width="{StaticResource FontIcon}" Height="{StaticResource FontIcon}" Stretch="Uniform" />
+                </Button>
+                <TextBlock x:Name="AppName" Style="{StaticResource BarText}" FontWeight="SemiBold" Margin="8,0" MaxWidth="320" />
+                <ItemsControl x:Name="Menus" Focusable="False">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate><StackPanel Orientation="Horizontal" /></ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                </ItemsControl>
+            </StackPanel>
+        </DockPanel>
+    </Border>
+</Window>

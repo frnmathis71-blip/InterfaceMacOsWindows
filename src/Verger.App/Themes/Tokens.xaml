@@ -5,6 +5,7 @@
     <!-- Typographie — charte § 3 -->
     <FontFamily x:Key="FontFamily">Segoe UI Variable Text, Inter, Segoe UI</FontFamily>
     <FontFamily x:Key="FontFamilyDisplay">Segoe UI Variable Display, Inter, Segoe UI</FontFamily>
+    <FontFamily x:Key="IconFontFamily">Segoe Fluent Icons, Segoe MDL2 Assets</FontFamily>
     <sys:Double x:Key="FontMenuBar">13</sys:Double>
     <sys:Double x:Key="FontCaption">11</sys:Double>
     <sys:Double x:Key="FontBody">13</sys:Double>
@@ -16,6 +17,7 @@
     <sys:Double x:Key="FontSettingsTitle">26</sys:Double>
     <sys:Double x:Key="FontTemperature">40</sys:Double>
     <sys:Double x:Key="FontClock">64</sys:Double>
+    <sys:Double x:Key="FontIcon">16</sys:Double>
     <!-- Espacements et dimensions — charte § 4 -->
     <sys:Double x:Key="Space1">4</sys:Double>
     <sys:Double x:Key="Space2">8</sys:Double>

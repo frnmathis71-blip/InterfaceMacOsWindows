@@ -18,6 +18,7 @@
     <Color x:Key="WindowContent">#1C1C26</Color>
     <Color x:Key="CardBackground">#2A2A36</Color>
     <Color x:Key="LaunchpadOverlay">#99000000</Color>
+    <Color x:Key="SliderFill">#F5F5F7</Color>
     <SolidColorBrush x:Key="BarBackgroundBrush" Color="{StaticResource BarBackground}" />
     <SolidColorBrush x:Key="SurfaceBackgroundBrush" Color="{StaticResource SurfaceBackground}" />
     <SolidColorBrush x:Key="DockBackgroundBrush" Color="{StaticResource DockBackground}" />
@@ -33,4 +34,5 @@
     <SolidColorBrush x:Key="WindowContentBrush" Color="{StaticResource WindowContent}" />
     <SolidColorBrush x:Key="CardBackgroundBrush" Color="{StaticResource CardBackground}" />
     <SolidColorBrush x:Key="LaunchpadOverlayBrush" Color="{StaticResource LaunchpadOverlay}" />
+    <SolidColorBrush x:Key="SliderFillBrush" Color="{StaticResource SliderFill}" />
 </ResourceDictionary>

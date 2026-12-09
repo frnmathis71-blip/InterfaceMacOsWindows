@@ -58,6 +58,7 @@ Couleurs : `#RRGGBB`, ou `#AARRGGBB` quand une opacité est indiquée.
 | `WindowContent` | `#1C1C26` | Contenu des réglages |
 | `CardBackground` | `#2A2A36` | Cartes des réglages |
 | `LaunchpadOverlay` | `#99000000` | Voile sous le flou du menu Démarrer (60 %) |
+| `SliderFill` | `#F5F5F7` | Remplissage des curseurs du Centre de contrôle |
 
 ### 2.3 Thème clair
 
@@ -78,6 +79,7 @@ Couleurs : `#RRGGBB`, ou `#AARRGGBB` quand une opacité est indiquée.
 | `WindowContent` | `#FFFFFF` | Contenu des réglages |
 | `CardBackground` | `#F5F5F7` | Cartes des réglages |
 | `LaunchpadOverlay` | `#66FFFFFF` | Voile sous le flou du menu Démarrer (40 %) |
+| `SliderFill` | `#3B82F6` | Remplissage des curseurs du Centre de contrôle |
 
 ### 2.4 Contraste élevé (NF-11)
 
@@ -104,7 +106,9 @@ Fluent UI Icons blanc :
 
 Famille : **Segoe UI Variable** (fournie avec Windows), repli **Inter**, puis Segoe UI.
 Jeton `FontFamily` = `Segoe UI Variable Text, Inter, Segoe UI`. Grands chiffres : `Segoe UI
-Variable Display, Inter, Segoe UI`.
+Variable Display, Inter, Segoe UI`. Pictogrammes système : police **Segoe Fluent Icons** (jeu Fluent
+UI de Windows 11), repli Segoe MDL2 Assets ; jeton `IconFontFamily` = `Segoe Fluent Icons, Segoe MDL2 Assets`,
+taille `FontIcon` (16 px, 13 px dans la barre de menu).
 
 | Jeton | Taille | Graisse | Usage |
 |---|---|---|---|
@@ -119,6 +123,7 @@ Variable Display, Inter, Segoe UI`.
 | `FontSettingsTitle` | 26 | Bold | Titre de l'onglet de réglages |
 | `FontTemperature` | 40 | Regular | Température du widget Météo |
 | `FontClock` | 64 | SemiBold | Heure du widget Horloge |
+| `FontIcon` | 16 | Regular | Pictogrammes Segoe Fluent Icons |
 
 ## 4. Espacements et dimensions
 
