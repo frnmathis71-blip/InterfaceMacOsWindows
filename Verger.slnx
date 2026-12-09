@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Verger.App/Verger.App.csproj" />
+    <Project Path="src/Verger.Core/Verger.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Verger.Tests/Verger.Tests.csproj" />
+  </Folder>
+</Solution>
