@@ -16,8 +16,8 @@ internal static class AppLauncher
     [DllImport("shell32.dll", CharSet = CharSet.Unicode)]
     private static extern int SHEmptyRecycleBin(IntPtr hwnd, string? rootPath, uint flags);
 
-    /// <summary>Une appli du Store est désignée par son AUMID (« Éditeur.Appli_xxx!App »).</summary>
-    public static bool IsStoreApp(string id) => id.Contains('!', StringComparison.Ordinal) && !Path.IsPathRooted(id);
+    /// <summary>Appli désignée par son nom dans shell:AppsFolder (AUMID du Store, « Éditeur.Appli_xxx!App »…) plutôt que par un chemin.</summary>
+    public static bool IsStoreApp(string id) => !Path.IsPathRooted(id);
 
     public static string ShellName(string id) => IsStoreApp(id) ? $@"shell:AppsFolder\{id}" : id;
 

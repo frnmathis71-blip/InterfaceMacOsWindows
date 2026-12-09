@@ -7,5 +7,6 @@ internal static class ModuleCatalog
     {
         controller.AddModule(new MenuBar.MenuBarModule(controller));
         controller.AddModule(new Dock.DockModule(controller));
+        controller.AddModule(new StartMenu.StartMenuModule(controller));
     }
 }

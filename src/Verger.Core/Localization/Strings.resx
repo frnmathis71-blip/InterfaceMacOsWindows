@@ -337,4 +337,43 @@
   <data name="Dock.Right" xml:space="preserve">
     <value>Droite</value>
   </data>
+  <data name="StartMenu.Title" xml:space="preserve">
+    <value>Menu Démarrer</value>
+  </data>
+  <data name="StartMenu.Search" xml:space="preserve">
+    <value>Rechercher</value>
+  </data>
+  <data name="StartMenu.Pinned" xml:space="preserve">
+    <value>Épinglées</value>
+  </data>
+  <data name="StartMenu.AllApps" xml:space="preserve">
+    <value>Toutes les applications</value>
+  </data>
+  <data name="StartMenu.NoResult" xml:space="preserve">
+    <value>Aucune application ne correspond à « {0} ».</value>
+  </data>
+  <data name="StartMenu.Pin" xml:space="preserve">
+    <value>Épingler en tête</value>
+  </data>
+  <data name="StartMenu.Unpin" xml:space="preserve">
+    <value>Désépingler</value>
+  </data>
+  <data name="StartMenu.AddToDock" xml:space="preserve">
+    <value>Garder dans le Dock</value>
+  </data>
+  <data name="StartMenu.NewFolder" xml:space="preserve">
+    <value>Nouveau dossier</value>
+  </data>
+  <data name="StartMenu.DefaultFolder" xml:space="preserve">
+    <value>Dossier</value>
+  </data>
+  <data name="StartMenu.MoveToFolder" xml:space="preserve">
+    <value>Ranger dans « {0} »</value>
+  </data>
+  <data name="StartMenu.RemoveFromFolder" xml:space="preserve">
+    <value>Sortir du dossier</value>
+  </data>
+  <data name="StartMenu.FolderName" xml:space="preserve">
+    <value>Nom du dossier</value>
+  </data>
 </root>
