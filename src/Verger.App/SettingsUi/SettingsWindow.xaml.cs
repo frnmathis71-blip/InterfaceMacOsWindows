@@ -23,7 +23,7 @@ public partial class SettingsWindow : Window
             ["MenuBar"] = () => new MenuBarPage(),
             ["Dock"] = () => new DockPage(controller),
             ["StartMenu"] = () => new StartMenuPage(),
-            ["Widgets"] = () => new WidgetsPage(),
+            ["Widgets"] = () => new WidgetsPage(controller),
             ["Shortcuts"] = () => new ShortcutsPage(),
             ["About"] = () => new AboutPage(),
         };

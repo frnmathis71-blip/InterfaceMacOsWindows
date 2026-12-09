@@ -376,4 +376,124 @@
   <data name="StartMenu.FolderName" xml:space="preserve">
     <value>Nom du dossier</value>
   </data>
+  <data name="Widget.Clock" xml:space="preserve">
+    <value>Horloge</value>
+  </data>
+  <data name="Widget.Weather" xml:space="preserve">
+    <value>Météo</value>
+  </data>
+  <data name="Widget.Photo" xml:space="preserve">
+    <value>Photo</value>
+  </data>
+  <data name="Widget.Music" xml:space="preserve">
+    <value>Musique</value>
+  </data>
+  <data name="Widget.Calendar" xml:space="preserve">
+    <value>Calendrier</value>
+  </data>
+  <data name="Widget.Battery" xml:space="preserve">
+    <value>Batterie</value>
+  </data>
+  <data name="Widget.System" xml:space="preserve">
+    <value>Système</value>
+  </data>
+  <data name="Widget.Notes" xml:space="preserve">
+    <value>Notes</value>
+  </data>
+  <data name="Widget.Error" xml:space="preserve">
+    <value>Widget momentanément indisponible</value>
+  </data>
+  <data name="Widget.Small" xml:space="preserve">
+    <value>Petite taille</value>
+  </data>
+  <data name="Widget.Large" xml:space="preserve">
+    <value>Grande taille</value>
+  </data>
+  <data name="Widget.Remove" xml:space="preserve">
+    <value>Retirer le widget</value>
+  </data>
+  <data name="Widget.Cpu" xml:space="preserve">
+    <value>Processeur</value>
+  </data>
+  <data name="Widget.Memory" xml:space="preserve">
+    <value>Mémoire</value>
+  </data>
+  <data name="Widget.NoBattery" xml:space="preserve">
+    <value>Pas de batterie</value>
+  </data>
+  <data name="Widget.Charging" xml:space="preserve">
+    <value>En charge</value>
+  </data>
+  <data name="Widget.OnBattery" xml:space="preserve">
+    <value>Sur batterie</value>
+  </data>
+  <data name="Widget.NotesPlaceholder" xml:space="preserve">
+    <value>Ajouter une note…</value>
+  </data>
+  <data name="Widget.PhotoEmpty" xml:space="preserve">
+    <value>Choisissez une image ou un dossier dans les réglages.</value>
+  </data>
+  <data name="Widget.WeatherLoading" xml:space="preserve">
+    <value>Météo en cours de chargement…</value>
+  </data>
+  <data name="Widget.CityNotFound" xml:space="preserve">
+    <value>Ville introuvable : « {0} »</value>
+  </data>
+  <data name="Weather.MaxMin" xml:space="preserve">
+    <value>Max {0}° Min {1}°</value>
+  </data>
+  <data name="Weather.Clear" xml:space="preserve">
+    <value>Ensoleillé</value>
+  </data>
+  <data name="Weather.PartlyCloudy" xml:space="preserve">
+    <value>Éclaircies</value>
+  </data>
+  <data name="Weather.Cloudy" xml:space="preserve">
+    <value>Nuageux</value>
+  </data>
+  <data name="Weather.Fog" xml:space="preserve">
+    <value>Brouillard</value>
+  </data>
+  <data name="Weather.Drizzle" xml:space="preserve">
+    <value>Bruine</value>
+  </data>
+  <data name="Weather.Rain" xml:space="preserve">
+    <value>Pluie</value>
+  </data>
+  <data name="Weather.Snow" xml:space="preserve">
+    <value>Neige</value>
+  </data>
+  <data name="Weather.Storm" xml:space="preserve">
+    <value>Orage</value>
+  </data>
+  <data name="Widgets.Placed" xml:space="preserve">
+    <value>Widgets sur le bureau</value>
+  </data>
+  <data name="Widgets.Add" xml:space="preserve">
+    <value>Ajouter un widget</value>
+  </data>
+  <data name="Widgets.City" xml:space="preserve">
+    <value>Ville de la météo</value>
+  </data>
+  <data name="Widgets.CityHint" xml:space="preserve">
+    <value>Données Open-Meteo : seul accès à Internet de Verger.</value>
+  </data>
+  <data name="Widgets.PhotoPath" xml:space="preserve">
+    <value>Image ou dossier du cadre photo</value>
+  </data>
+  <data name="Widgets.Browse" xml:space="preserve">
+    <value>Choisir…</value>
+  </data>
+  <data name="Widgets.PhotoInterval" xml:space="preserve">
+    <value>Changer de photo toutes les (secondes)</value>
+  </data>
+  <data name="Widgets.Validate" xml:space="preserve">
+    <value>Valider</value>
+  </data>
+  <data name="Widgets.CityFound" xml:space="preserve">
+    <value>Ville trouvée : {0}</value>
+  </data>
+  <data name="Widgets.None" xml:space="preserve">
+    <value>Aucun widget sur le bureau.</value>
+  </data>
 </root>

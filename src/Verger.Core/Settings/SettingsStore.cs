@@ -88,6 +88,10 @@ public sealed class SettingsStore(string path, ILog log)
         s.StartMenu.Folders ??= [];
         s.Dock.IconSize = Math.Clamp(s.Dock.IconSize, DesignTokens.Dimension("DockIconSizeMin"), DesignTokens.Dimension("DockIconSizeMax"));
         s.Dock.Magnification = Math.Clamp(s.Dock.Magnification, 1.0, DesignTokens.Dimension("DockMagnificationMax"));
+        s.Widgets.PhotoIntervalSeconds = Math.Clamp(s.Widgets.PhotoIntervalSeconds, 5, 3600);
+        s.Widgets.WeatherCity ??= "";
+        s.Widgets.PhotoPath ??= "";
+        s.Widgets.NotesText ??= "";
         if (string.IsNullOrWhiteSpace(s.MenuBar.ClockFormat)) s.MenuBar.ClockFormat = new MenuBarSettings().ClockFormat;
         if (string.IsNullOrWhiteSpace(s.General.EmergencyHotkey)) s.General.EmergencyHotkey = new GeneralSettings().EmergencyHotkey;
         s.Version = VergerSettings.CurrentVersion;
