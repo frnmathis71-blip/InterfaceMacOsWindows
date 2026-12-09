@@ -426,4 +426,21 @@
             </Setter.Value>
         </Setter>
     </Style>
+    <!-- Info-bulle (Dock) : MenuBackground, rayon 8 -->
+    <Style TargetType="ToolTip">
+        <Setter Property="FontFamily" Value="{StaticResource FontFamily}" />
+        <Setter Property="FontSize" Value="{StaticResource FontBody}" />
+        <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
+        <Setter Property="HasDropShadow" Value="True" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="ToolTip">
+                    <Border Background="{DynamicResource MenuBackgroundBrush}" BorderBrush="{DynamicResource BorderBrush}"
+                            BorderThickness="{StaticResource BorderThickness}" CornerRadius="{StaticResource RadiusMenu}" Padding="12,4">
+                        <ContentPresenter />
+                    </Border>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
 </ResourceDictionary>

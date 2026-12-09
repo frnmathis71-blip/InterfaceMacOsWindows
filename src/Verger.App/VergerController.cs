@@ -55,6 +55,11 @@ internal sealed class VergerController : IDisposable
     public event EventHandler? SettingsChanged;
     public event EventHandler? SettingsReplaced;
 
+    /// <summary>Ouverture du menu Démarrer demandée (icône du Dock MD-10, touche Windows MD-01) ; null = écran de la souris.</summary>
+    public event EventHandler<Core.Screens.ScreenInfo?>? StartMenuRequested;
+
+    public void RequestStartMenu(Core.Screens.ScreenInfo? screen = null) => StartMenuRequested?.Invoke(this, screen);
+
     /// <summary>Ajoute un élément visible (barre, Dock, widgets, menu Démarrer) avant <see cref="Start"/>.</summary>
     public void AddModule(IVergerModule module) => _modules.Add(module);
 

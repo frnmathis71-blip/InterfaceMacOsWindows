@@ -5,9 +5,47 @@
     <StackPanel>
         <TextBlock Style="{StaticResource SettingsPageTitle}" Text="{loc:Tr Tab.Dock}" />
         <Border Style="{StaticResource SettingsCard}"><StackPanel>
-                <Border Style="{StaticResource SettingsRowLast}"><DockPanel>
+                <Border Style="{StaticResource SettingsRow}"><DockPanel>
                     <CheckBox DockPanel.Dock="Right" Style="{StaticResource ToggleSwitch}" Margin="16,0,0,0" IsChecked="{Binding Dock.Enabled, NotifyOnSourceUpdated=True}" />
-                    <StackPanel VerticalAlignment="Center"><TextBlock Style="{StaticResource SettingsLabel}" Text="{loc:Tr Dock.Enabled}" /></StackPanel>
+                    <TextBlock Style="{StaticResource SettingsLabel}" Text="{loc:Tr Dock.Enabled}" />
+                </DockPanel></Border>
+                <Border Style="{StaticResource SettingsRow}"><DockPanel>
+                    <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" Margin="16,0,0,0">
+                        <TextBlock Style="{StaticResource SettingsHint}" Margin="0,0,12,0" Text="{loc:Tr Dock.Small}" />
+                        <Slider Style="{StaticResource Slider}" Width="180" Minimum="32" Maximum="96" SmallChange="4" LargeChange="4" IsSnapToTickEnabled="True" TickFrequency="4"
+                                Value="{Binding Dock.IconSize, NotifyOnSourceUpdated=True}" />
+                        <TextBlock Style="{StaticResource SettingsHint}" Margin="12,0,0,0" Text="{loc:Tr Dock.Large}" />
+                    </StackPanel>
+                    <TextBlock Style="{StaticResource SettingsLabel}" Text="{loc:Tr Dock.Size}" />
+                </DockPanel></Border>
+                <Border Style="{StaticResource SettingsRow}"><DockPanel>
+                    <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" Margin="16,0,0,0">
+                        <TextBlock Style="{StaticResource SettingsHint}" Margin="0,0,12,0" Text="{loc:Tr Dock.MagnificationOff}" />
+                        <Slider Style="{StaticResource Slider}" Width="180" Minimum="1" Maximum="2" SmallChange="0.1" LargeChange="0.1" IsSnapToTickEnabled="True" TickFrequency="0.1"
+                                Value="{Binding Dock.Magnification, NotifyOnSourceUpdated=True}" />
+                        <TextBlock Style="{StaticResource SettingsHint}" Margin="12,0,0,0" Text="{loc:Tr Dock.MagnificationMax}" />
+                    </StackPanel>
+                    <TextBlock Style="{StaticResource SettingsLabel}" Text="{loc:Tr Dock.Magnification}" />
+                </DockPanel></Border>
+                <Border Style="{StaticResource SettingsRow}"><DockPanel>
+                    <CheckBox DockPanel.Dock="Right" Style="{StaticResource ToggleSwitch}" Margin="16,0,0,0" IsChecked="{Binding Dock.AutoHide, NotifyOnSourceUpdated=True}" />
+                    <TextBlock Style="{StaticResource SettingsLabel}" Text="{loc:Tr Dock.AutoHide}" />
+                </DockPanel></Border>
+                <Border Style="{StaticResource SettingsRow}"><DockPanel>
+                    <CheckBox DockPanel.Dock="Right" Style="{StaticResource ToggleSwitch}" Margin="16,0,0,0" IsChecked="{Binding Dock.ShowOnAllScreens, NotifyOnSourceUpdated=True}" />
+                    <TextBlock Style="{StaticResource SettingsLabel}" Text="{loc:Tr Dock.AllScreens}" />
+                </DockPanel></Border>
+                <Border Style="{StaticResource SettingsRow}"><DockPanel>
+                    <CheckBox DockPanel.Dock="Right" Style="{StaticResource ToggleSwitch}" Margin="16,0,0,0" IsChecked="{Binding Dock.AnimateLaunch, NotifyOnSourceUpdated=True}" />
+                    <TextBlock Style="{StaticResource SettingsLabel}" Text="{loc:Tr Dock.AnimateLaunch}" />
+                </DockPanel></Border>
+                <Border Style="{StaticResource SettingsRowLast}"><DockPanel>
+                    <Border DockPanel.Dock="Right" Style="{StaticResource SegmentedGroup}"><StackPanel Orientation="Horizontal">
+                        <RadioButton Style="{StaticResource Segment}" GroupName="Position" Content="{loc:Tr Dock.Left}" IsChecked="{Binding Dock.Position, Converter={StaticResource EnumIs}, ConverterParameter=Left, NotifyOnSourceUpdated=True}" />
+                        <RadioButton Style="{StaticResource Segment}" GroupName="Position" Content="{loc:Tr Dock.Bottom}" IsChecked="{Binding Dock.Position, Converter={StaticResource EnumIs}, ConverterParameter=Bottom, NotifyOnSourceUpdated=True}" />
+                        <RadioButton Style="{StaticResource Segment}" GroupName="Position" Content="{loc:Tr Dock.Right}" IsChecked="{Binding Dock.Position, Converter={StaticResource EnumIs}, ConverterParameter=Right, NotifyOnSourceUpdated=True}" />
+                    </StackPanel></Border>
+                    <TextBlock Style="{StaticResource SettingsLabel}" Text="{loc:Tr Dock.Position}" />
                 </DockPanel></Border>
         </StackPanel></Border>
         <TextBlock Style="{StaticResource SettingsSection}" Text="{loc:Tr Dock.TaskbarSection}" />
